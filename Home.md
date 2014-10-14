@@ -4,4 +4,4 @@ The drivers are written in Assembly Code until such time as I can get the depart
 Target devices are the ATmega164P and ATmega328P. Most of the drivers are general enough to work on other AVR 8bit devices.  
 
 TODO: User page for [I2C Master lib](https://github.com/CmdrZin/chip_avr_asm_lib/tree/master/I2C_Master_lib)  
-TODO: User page for I2C Slave lib  
+TODO: User page for [I2C Slave lib](https://github.com/CmdrZin/chip_avr_asm_lib/tree/master/I2C_Slave_lib)  
