@@ -6,3 +6,4 @@ Target devices are the ATmega164P and ATmega328P. Most of the drivers are genera
 TODO: User page for [I2C Master lib](https://github.com/CmdrZin/chip_avr_asm_lib/tree/master/I2C_Master_lib)  
 TODO: User page for [I2C Slave lib](https://github.com/CmdrZin/chip_avr_asm_lib/tree/master/I2C_Slave_lib)  
 TODO: User page for [Conversions lib](https://github.com/CmdrZin/chip_avr_asm_lib/tree/master/Conversions_lib)  
+TODO: User page for [FIFO lib](https://github.com/CmdrZin/chip_avr_asm_lib/tree/master/FIFO_lib)  
