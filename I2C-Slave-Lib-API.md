@@ -9,18 +9,18 @@ Prep: In i2c_slave.asm, set SLAVE_ADRS to a valid 7 bit I2C address to used.
     	I2C_ERROR_OV		Overflow on input buffer. Last byte in buffer is overwritten.  
 
     i2c_status  
-    	I2C_STATUS_IDLE		Awaiting to be addressed.  
-    	I2C_STATUS_RECEIVING	Incoming message being received.  
-    	I2C_STATUS_MSG_RCVD	Rec'd message in buffer. Blocks until read out.  
-    				Call i2c_slave_init after reading buffer.  
-    	I2C_STATUS_SENDING	Outgoing message being sent.  
+    	I2C_STATUS_IDLE        Awaiting to be addressed.  
+    	I2C_STATUS_RECEIVING   Incoming message being received.  
+    	I2C_STATUS_MSG_RCVD    Rec'd message in buffer. Blocks until read out.  
+                            Call i2c_slave_init after reading buffer.  
+    	I2C_STATUS_SENDING     Outgoing message being sent.  
 
     i2c_buffer_in  
     	Receiving buffer.  
     i2c_buffer_in_cnt  
     	Number of bytes in the i2c_buffer_in buffer.  
 
-Functions  
+    Functions  
     i2c_init_slave  
     	Initialize the TWI hardware to support I2C Slave interface. This needs to be called once.  
     	input reg:	none  
