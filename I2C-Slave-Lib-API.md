@@ -7,7 +7,7 @@ Prep: In i2c_slave.asm, set SLAVE_ADRS to a valid 7 bit I2C address to used.
     i2c_error				Cleared on Slave address match.  
     	I2C_ERROR_NONE		No errors.  
     	I2C_ERROR_OV		Overflow on input buffer. Last byte in buffer is  
-                          overwritten.  
+                            overwritten.  
 
     i2c_status  
     	I2C_STATUS_IDLE        Awaiting to be addressed.  
@@ -24,19 +24,19 @@ Prep: In i2c_slave.asm, set SLAVE_ADRS to a valid 7 bit I2C address to used.
     Functions  
     i2c_init_slave  
     	Initialize the TWI hardware to support I2C Slave interface. This needs to  
-      be called once.  
+        be called once.  
     	input reg:	none  
     	output reg:	none  
 
     i2c_slave_init  
     	Initialize the TWI for SLAVE I2C interface to receive data. This is  
-      called to prime the Slave to receive data.  
+        called to prime the Slave to receive data.  
     	The interface will be disabled after receiving a message to prevent  
-      overflow.  
+        overflow.  
     	input reg:	none  
     	output reg:	none  
 
     i2c_iter  
     	This is the I2C Slave interrupt service routine. It is enabled by the  
-      i2c_slave_init() call and disabled when a message is received.  
-      i2c_status indicates the state of the function.  
+        i2c_slave_init() call and disabled when a message is received.  
+        i2c_status indicates the state of the function.  
