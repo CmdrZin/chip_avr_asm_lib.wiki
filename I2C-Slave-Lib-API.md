@@ -1,6 +1,6 @@
 The I2C_Slave_lib is an interrupt driven I2C Slave. The state machine like code is designed to automatically receive an incoming message into its i2c_buffer_in and record the number of byte received.  
 The interrupt service then disables itself to prevent the buffer from being overwritten while the application program reads the buffer.  
-After reading the buffer, the application program re-enabled the interrupt service.  
+After reading the buffer, the application program re-enables the interrupt service.  
 
 Prep: In i2c_slave.asm, set SLAVE_ADRS to a valid 7 bit I2C address to used.  
 
