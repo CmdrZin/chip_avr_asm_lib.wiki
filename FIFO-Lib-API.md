@@ -8,7 +8,7 @@ In 'C', the struct would look like this.
         char            tail;  
     }  
 
-In asm, it laid out this way.  
+In asm, it's laid out this way.  
 
     .equ  SER_BUFF_SIZE  = 32  
     .DSEG  
@@ -23,14 +23,14 @@ All registers are saved, so these functions can be called from an interrupt serv
     fifo_get  
     	Get one byte from FIFO.  
     	input reg:   X    *buffer  
-                  r19   buffer size  
+                     r19   buffer size  
     	output reg:  r17   data  
-                  r18   Data valid..0:valid..1:no data  
+                     r18   Data valid..0:valid..1:no data  
 
     fifo_put  
     	Put one byte into FIFO.  
     	input reg:   X    *buffer  
-                  r19   buffer size  
-                  r17   data  
+                     r19   buffer size  
+                     r17   data  
     	output reg:  none  
-     NOTE: If the FIFO is FULL, the data is NOT stored.  Currently, no error is returned.  
+    NOTE: If the FIFO is FULL, the data is NOT stored.  Currently, no error is returned.  
