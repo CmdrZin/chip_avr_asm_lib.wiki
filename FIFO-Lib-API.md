@@ -1,12 +1,15 @@
 The FIFO_lib is a fairly generic FIFO implimentation. It uses a standard data struct to allow the user to use the same code to manage many FIFOs.  
 In 'C', the struct would look like this.  
+
     #define SIZE  32  
     struct {  
         char[ SIZE ]    buff;  
         char            head;  
         char            tail;  
     }  
+
 In asm, it laid out this way.  
+
     .equ  SER_BUFF_SIZE  = 32  
     .DSEG  
     ser_in_buff:      .BYTE  SER_BUFF_SIZE  
